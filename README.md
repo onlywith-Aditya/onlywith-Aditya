@@ -1,202 +1,188 @@
-## Hi there 👋
-# 👋 Hello, I'm Aditya Dadhich
+<!-- ============================  HEADER  ============================ -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Aditya%20Dadhich&fontSize=52&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Software%20Developer%20%E2%80%A2%20Full-Stack%20%E2%80%A2%20Applied%20ML&descAlignY=60&descSize=18" alt="Aditya Dadhich banner"/>
+</p>
 
-> *"First, solve the problem. Then, write the code." - John Johnson*
+<p align="center">
+  <a href="https://github.com/onlywith-Aditya">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&lines=MCA+%40+Manipal+University+Jaipur+(2025%E2%80%932027);Building+Flutter+%2B+Firebase+apps;GRU+emotion-forecasting+research;Open+to+6-month+internships+%F0%9F%9A%80" alt="Typing intro"/>
+  </a>
+</p>
 
-🎓 **MCA Student** | **Manipal University Jaipur**  
-🚀 **Aspiring Software Developer** | **Passionate Problem Solver**  
-📍 **Jaipur, Rajasthan, India** | **Open to Opportunities**
+<p align="center">
+  <a href="https://www.linkedin.com/in/adityadadhich"><img src="https://img.shields.io/badge/LinkedIn-adityadadhich-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://github.com/onlywith-Aditya"><img src="https://img.shields.io/badge/GitHub-onlywith--Aditya-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <img src="https://komarev.com/ghpvc/?username=onlywith-Aditya&style=for-the-badge&color=0e75b6&label=Profile+views" alt="Profile views"/>
+</p>
 
----
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
 
-## 📊 **About Me**
+## 🧑‍💻 About me
 
-I'm a passionate Computer Science student pursuing my Master's in Computer Applications at Manipal University Jaipur. My journey in technology began with curiosity and has evolved into a dedicated pursuit of software development excellence. I believe in learning by building and documenting every step of the journey.
+<p align="center">
+  <img src="assets/terminal.svg" width="100%" alt="Animated terminal: whoami, focus, achievements, research and status"/>
+</p>
 
-### **🎯 My Philosophy**
-- **Code with Purpose**: Every line should solve a real problem
-- **Learn in Public**: Share knowledge and grow with the community
-- **Build Consistently**: Small, daily progress compounds into expertise
-- **Document Everything**: Clear documentation is as important as the code itself
+- 🔭 Building **cross-platform apps** with Flutter & Firebase and **ML systems** with TensorFlow & Streamlit
+- 📄 Presented my research on **GRU-based emotion forecasting** at a conference
+- 🏆 **1st place** – Prompt Engineering Competition, MBM College (2025) · **Finalist** – IIC 2.0 & IIC 3.0 Hackathons
+- 🤝 Core team member – **Centaurus Arena Club**
+- 💬 Ask me about **Flutter, Python, ML pipelines, or DSA**
 
-### **🌟 Current Focus**
-- 📱 **Mobile Development**: Building Flutter applications
-- 🧠 **Machine Learning**: Exploring data science fundamentals
-- 🔧 **Backend Systems**: Mastering databases and APIs
-- 🌐 **Web Development**: From HTML/CSS to modern JavaScript frameworks
-- 🧐 **DSA**: Building logic.
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
 
----
+## 🚀 Featured projects
 
-## 🛠️ **Technical Skills**
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### **💻 Programming Languages**
-![Python](https://img.shields.io/badge/Python-Expert-3776AB?logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-Intermediate-F7DF1E?logo=javascript&logoColor=black)
-![Dart](https://img.shields.io/badge/Dart-Learning-0175C2?logo=dart&logoColor=white)
-![C](https://img.shields.io/badge/C-Intermediate-00599C?logo=c&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-Proficient-4479A1?logo=postgresql&logoColor=white)
+### 🧠 Emotion Forecasting with GRU
+Forecasts next-day emotional affect from 7 days of mood history. Includes a user-grouped split, mean and persistence baselines, a weighted-MAE loss, unit tests and a Streamlit demo.
+**Research paper presented at a conference.**
 
-### **📱 Mobile Development**
-![Flutter](https://img.shields.io/badge/Flutter-Learning-02569B?logo=flutter&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-Upcoming-FFCA28?logo=firebase&logoColor=black)
+`TensorFlow` `Keras` `Streamlit` `pytest`
 
-### **🌐 Web Technologies**
-![HTML5](https://img.shields.io/badge/HTML5-Proficient-E34F26?logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-Proficient-1572B6?logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-Upcoming-61DAFB?logo=react&logoColor=black)
+[![Repo](https://img.shields.io/badge/View_Repo-2c5364?style=flat-square&logo=github)](https://github.com/onlywith-Aditya/emotion-forecasting-gru)
 
-### **📊 Data Science & ML**
-![Pandas](https://img.shields.io/badge/Pandas-Expert-150458?logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-Expert-013243?logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-Expert-11557C?logo=python&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-Learning-F7931E?logo=scikit-learn&logoColor=white)
+</td>
+<td width="50%" valign="top">
 
-### **🔧 Tools & Platforms**
-![Git](https://img.shields.io/badge/Git-Proficient-F05032?logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-Proficient-181717?logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-Daily%20Driver-007ACC?logo=visual-studio-code&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-Experienced-003B57?logo=sqlite&logoColor=white)
+### 📱 Unhook
+Inter-university social app built as my major project.
 
----
+`Flutter` `Dart` `Firebase`
 
-## 📚 **Academic Journey**
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-### **🎓 Manipal University Jaipur**
-**Master of Computer Applications (MCA)**  
-*Expected Graduation: 2027*  
-**Current CGPA**: [9.0]
+### 🛡️ Safora
+Women-safety alert app, built as a team for my MCA minor project and the IIC hackathon. I built the **emergency-contact management** and **location** modules.
 
-### **📖 Relevant Coursework**
-- Data Structures & Algorithms
-- Database Management Systems
-- Object-Oriented Programming
-- Software Engineering
-- Web Technologies
-- Machine Learning
+`Flutter` `Firebase`
 
-### **🏆 Academic Achievements**
-- [ ] Scholarship Achiever
-- [ ] Research Paper Participation
-- [ ] Smart India Hackathon Participation
-- [ ] IIC Hackathon Participation
----
+</td>
+<td width="50%" valign="top">
 
-## 🚀 **Featured Projects**
+### 💊 Hippo
+Medicine-reminder app that helps users stay on schedule with their doses.
 
-### **📱 Flutter Projects** [![View All](https://img.shields.io/badge/View%20All-8A2BE2)](https://github.com/onlywith-Aditya/Flutter-Playground)
-- **MUJ UNhook**: University management system (Major Project)
-- **Blinkit Clone**: Grocery delivery app UI
-- **Calculator**: Full-featured arithmetic calculator
-- **6+ Mini Apps**: Weather, Todo, Fitness tracker, and more
+`Flutter` `Dart`
 
-### **🧠 Machine Learning** [![Explore](https://img.shields.io/badge/Explore-FF6B6B)](https://github.com/onlywith-Aditya/Machine-Learning)
-- **Wine Quality Analysis**: EDA & Statistical analysis
-- **Statistical Suite**: Comprehensive analysis toolkit
-- **Data Visualization Gallery**: 20+ plot types implemented
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-### **⚡ DSA Mastery** [![Practice](https://img.shields.io/badge/Practice-4ECDC4)](https://github.com/onlywith-Aditya/DSA-Mastery)
-- **Multi-language Solutions**: Python, C, C++
-- **250+ Problems Solved**: Arrays, Strings, Linked Lists
-- **Algorithm Visualizations**: Learning through implementation
+### 📊 FinAnalysis
+Personal-finance analysis app with interactive data exploration and charts.
 
-### **🌐 Web Development** [![Build](https://img.shields.io/badge/Build-FFD166)](https://github.com/onlywith-Aditya/Web-Development)
-- **Interactive Calculator**: Vanilla JavaScript
-- **Portfolio Website**: Responsive HTML/CSS
-- **Todo Application**: Local storage integration
+`Python` `Streamlit` `Pandas`
 
----
+</td>
+<td width="50%" valign="top">
 
-## 📈 **GitHub Statistics**
+### 🧪 Playgrounds
+- [Flutter-Playground](https://github.com/onlywith-Aditya/Flutter-Playground): 6+ mini apps
+- [Machine-Learning](https://github.com/onlywith-Aditya/Machine-Learning): EDA & statistics
+- [DSA-Mastery](https://github.com/onlywith-Aditya/DSA-Mastery): Python, C, C++ solutions
+- [Web-Development](https://github.com/onlywith-Aditya/Web-Development): HTML, CSS, JS builds
 
-<div align="center">
-  
-![Aditya's GitHub Stats](https://github-readme-stats.vercel.app/api?username=onlywith-Aditya&show_icons=true&theme=radical&hide_title=true)
+</td>
+</tr>
+</table>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=onlywith-Aditya&layout=compact&theme=radical&hide_title=true)
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=onlywith-Aditya&theme=radical)
+## 🛠️ Tech stack
 
-</div>
+**Languages**
+<p>
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,dart,js,html,css&perline=10" alt="Languages"/>
+</p>
 
----
+**App & Backend**
+<p>
+  <img src="https://skillicons.dev/icons?i=flutter,firebase,sqlite,mysql&perline=10" alt="App and backend"/>
+</p>
 
-## 🏆 **Learning Achievements**
+**Machine Learning & Data**
+<p>
+  <img src="https://skillicons.dev/icons?i=tensorflow,sklearn&perline=10" alt="ML"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white" alt="Matplotlib"/>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
+</p>
 
-### **📊 Progress Metrics**
-```yaml
-total_repositories: 5+
-total_commits: 100+
-lines_of_code: 10,000+
-hours_learning: 100+
-```
+**Tools**
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,idea&perline=10" alt="Tools"/>
+</p>
 
-### **🎯 Current Learning Goals**
-1. **Complete Flutter Major Project** - MUJ UNhook (April 2024)
-2. **Master React Fundamentals** - Build 3 projects (May 2024)
-3. **LeetCode 150 Problems** - Daily problem solving
-4. **Learn Firebase & MongoDB** - Backend development (June 2024)
-5. **Contribute to Open Source** - First meaningful contribution
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
 
----
+## 🏆 Achievements
 
+| | |
+|---|---|
+| 🥇 | **1st place** — Prompt Engineering Competition, MBM College (2025) |
+| 🏅 | **Finalist** — IIC 2.0 Hackathon |
+| 🏅 | **Finalist** — IIC 3.0 Hackathon |
+| 📄 | **Research presentation** — *Emotion Prediction Model: Using GRU Forecasting* (conference) |
+| 🧩 | **150+ DSA problems** — 100 on LeetCode, 50 on GeeksforGeeks |
+| 🤝 | **Core team** — Centaurus Arena Club |
 
-### **Documentation Style**
-I believe in writing code that's:
-- ✅ **Self-documenting** with clear variable names
-- ✅ **Well-commented** for complex logic
-- ✅ **README-first** approach for all projects
-- ✅ **Example-driven** with practical use cases
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
 
----
+## 📈 GitHub stats
 
-## 🎯 **Career Goals**
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=onlywith-Aditya&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=onlywith-Aditya&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages"/>
+</p>
 
-### **Short-term (2024)**
-1. Secure a software development internship
-2. Build 10+ production-ready projects
-3. Master MERN/Flutter stack
-4. Network with 100+ developers
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=onlywith-Aditya&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+</p>
 
-### **Long-term Vision**
-- **Become a Full-Stack Developer** with expertise in mobile and web
-- **Contribute to Open Source** projects regularly
-- **Mentor Beginners** in their coding journey
-- **Build Products** that positively impact education
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=onlywith-Aditya&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" width="95%"/>
+</p>
 
----
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
 
-## 🌟 **Personal Attributes**
+## 🐍 Contribution snake
 
-### **What Drives Me**
-- **Curiosity**: Always asking "how does this work?"
-- **Resilience**: Embracing challenges as learning opportunities
-- **Attention to Detail**: Writing clean, maintainable code
-- **Collaboration**: Believing we grow faster together
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/onlywith-Aditya/onlywith-Aditya/output/github-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/onlywith-Aditya/onlywith-Aditya/output/github-snake.svg"/>
+    <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/onlywith-Aditya/onlywith-Aditya/output/github-snake.svg"/>
+  </picture>
+</p>
 
-### **Beyond Code**
-- 📚 **Reading**: Tech blogs and Videos
-- 🎵 **Music**: While coding for focus
-- 🏸 **Sports**: Tennis enthusiast
-- ✈️ **Travel**: Exploring new places and cultures
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
 
----
+## 🎯 Currently
 
-## 📫 **Let's Connect**
+- 🔨 Deepening **full-stack development** skills
+- 🧠 Going deeper into **applied ML** and model evaluation
+- 🧩 Solving DSA problems daily
+- 🌱 Working towards my **first open-source contribution**
 
-<div align="center">
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin&logoColor=white)](https://linkedin.com/in/your-profile)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?logo=github&logoColor=white)](https://github.com/onlywith-Aditya)
-[![Twitter](https://img.shields.io/badge/Twitter-Follow-1DA1F2?logo=twitter&logoColor=white)](https://twitter.com/your-handle)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-FF7139?logo=firebase&logoColor=white)](https://your-portfolio.com)
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?logo=gmail&logoColor=white)](mailto:your.email@example.com)
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=22D3EE&center=true&vCenter=true&width=520&lines=Thanks+for+visiting!;Let%27s+build+something+together+%F0%9F%A4%9D" alt="Thanks for visiting"/>
+</p>
 
-</div>
+<p align="center">
+  <a href="https://www.linkedin.com/in/adityadadhich">Connect on LinkedIn</a> · open to internships, collaborations and research discussions
+</p>
 
-**Last Updated**: 01 Feb, 2026🔥
-
----
-
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" alt="footer"/>
+</p>
