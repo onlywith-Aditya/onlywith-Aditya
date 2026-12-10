@@ -167,7 +167,6 @@ Personal-finance analysis app with interactive data exploration and charts.
 ## 📈 GitHub stats
 
 <p align="center">
-  <img height="170" src="profile/stats.svg" alt="GitHub stats"/>
   <img height="170" src="profile/top-langs.svg" alt="Top languages"/>
 </p>
 
