@@ -1,33 +1,37 @@
-<!-- ============================  HEADER  ============================ -->
+<!-- ==========================  BLACK · YELLOW · WHITE  ========================== -->
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Aditya%20Dadhich&fontSize=52&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Software%20Developer%20%E2%80%A2%20Full-Stack%20%E2%80%A2%20Applied%20ML&descAlignY=60&descSize=18" alt="Aditya Dadhich banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,60:1a1a1a,100:FFD60A&height=230&section=header&text=ADITYA%20DADHICH&fontSize=58&fontColor=FFD60A&stroke=FFFFFF&strokeWidth=1&animation=twinkling&fontAlignY=40&desc=Software%20Developer%20%E2%80%A2%20Full-Stack%20%E2%80%A2%20Applied%20ML&descSize=18&descAlignY=62&descColor=FFFFFF" alt="Aditya Dadhich banner"/>
 </p>
 
 <p align="center">
   <a href="https://github.com/onlywith-Aditya">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&lines=MCA+%40+Manipal+University+Jaipur+(2025%E2%80%932027);Building+Flutter+%2B+Firebase+apps;GRU+emotion-forecasting+research;Open+to+6-month+internships+%F0%9F%9A%80" alt="Typing intro"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=FFD60A&center=true&vCenter=true&width=640&lines=MCA+%40+Manipal+University+Jaipur;Flutter+%2B+Firebase+App+Developer;GRU+Emotion-Forecasting+Researcher;Open+to+6-month+Internships+%E2%9A%A1" alt="Typing intro"/>
   </a>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/adityadadhich"><img src="https://img.shields.io/badge/LinkedIn-adityadadhich-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://github.com/onlywith-Aditya"><img src="https://img.shields.io/badge/GitHub-onlywith--Aditya-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-  <img src="https://komarev.com/ghpvc/?username=onlywith-Aditya&style=for-the-badge&color=0e75b6&label=Profile+views" alt="Profile views"/>
+  <a href="https://www.linkedin.com/in/adityadadhich"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=FFD60A" alt="LinkedIn"/></a>
+  <a href="https://github.com/onlywith-Aditya"><img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=FFD60A" alt="GitHub"/></a>
+  <img src="https://img.shields.io/badge/Status-Open_to_Internships-FFD60A?style=for-the-badge&logo=rocket&logoColor=000000&labelColor=000000" alt="Open to internships"/>
+  <img src="https://komarev.com/ghpvc/?username=onlywith-Aditya&style=for-the-badge&color=FFD60A&label=VIEWS" alt="Profile views"/>
 </p>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
 
-## 🧑‍💻 About me
+## ⚡ About me
 
 <p align="center">
   <img src="assets/terminal.svg" width="100%" alt="Animated terminal: whoami, focus, achievements, research and status"/>
 </p>
 
-- 🔭 Building **cross-platform apps** with Flutter & Firebase and **ML systems** with TensorFlow & Streamlit
-- 📄 Presented my research on **GRU-based emotion forecasting** at a conference
-- 🏆 **1st place** – Prompt Engineering Competition, MBM College (2025) · **Finalist** – IIC 2.0 & IIC 3.0 Hackathons
-- 🤝 Core team member – **Centaurus Arena Club**
-- 💬 Ask me about **Flutter, Python, ML pipelines, or DSA**
+> **"First, solve the problem. Then, write the code."** — John Johnson
+
+- 🟨 **Building** cross-platform apps with **Flutter & Firebase** and ML systems with **TensorFlow & Streamlit**
+- 🟨 **Presented** my research on **GRU-based emotion forecasting** at a conference
+- 🟨 **Won 1st place** in the Prompt Engineering Competition, MBM College (2025)
+- 🟨 **Finalist** at IIC 2.0 & IIC 3.0 Hackathons · core team, **Centaurus Arena Club**
+- 🟨 **Ask me about** Flutter, Python, ML pipelines or DSA
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
 
@@ -38,20 +42,24 @@
 <td width="50%" valign="top">
 
 ### 🧠 Emotion Forecasting with GRU
-Forecasts next-day emotional affect from 7 days of mood history. Includes a user-grouped split, mean and persistence baselines, a weighted-MAE loss, unit tests and a Streamlit demo.
+Forecasts next-day emotional affect from 7 days of mood history. User-grouped split, mean and persistence baselines, weighted-MAE loss, unit tests and a Streamlit demo.
 **Research paper presented at a conference.**
 
-`TensorFlow` `Keras` `Streamlit` `pytest`
+![TensorFlow](https://img.shields.io/badge/TensorFlow-000000?style=flat-square&logo=tensorflow&logoColor=FFD60A)
+![Streamlit](https://img.shields.io/badge/Streamlit-000000?style=flat-square&logo=streamlit&logoColor=FFD60A)
+![pytest](https://img.shields.io/badge/pytest-000000?style=flat-square&logo=pytest&logoColor=FFD60A)
 
-[![Repo](https://img.shields.io/badge/View_Repo-2c5364?style=flat-square&logo=github)](https://github.com/onlywith-Aditya/emotion-forecasting-gru)
+[![View repo](https://img.shields.io/badge/VIEW_REPO_→-FFD60A?style=for-the-badge&logo=github&logoColor=000000)](https://github.com/onlywith-Aditya/emotion-forecasting-gru)
 
 </td>
 <td width="50%" valign="top">
 
 ### 📱 Unhook
-Inter-university social app built as my major project.
+Inter-university social app, built as my major project.
 
-`Flutter` `Dart` `Firebase`
+![Flutter](https://img.shields.io/badge/Flutter-000000?style=flat-square&logo=flutter&logoColor=FFD60A)
+![Dart](https://img.shields.io/badge/Dart-000000?style=flat-square&logo=dart&logoColor=FFD60A)
+![Firebase](https://img.shields.io/badge/Firebase-000000?style=flat-square&logo=firebase&logoColor=FFD60A)
 
 </td>
 </tr>
@@ -59,9 +67,10 @@ Inter-university social app built as my major project.
 <td width="50%" valign="top">
 
 ### 🛡️ Safora
-Women-safety alert app, built as a team for my MCA minor project and the IIC hackathon. I built the **emergency-contact management** and **location** modules.
+Women-safety alert app, team-built for my MCA minor project and the IIC hackathon. I built the **emergency-contact management** and **location** modules.
 
-`Flutter` `Firebase`
+![Flutter](https://img.shields.io/badge/Flutter-000000?style=flat-square&logo=flutter&logoColor=FFD60A)
+![Firebase](https://img.shields.io/badge/Firebase-000000?style=flat-square&logo=firebase&logoColor=FFD60A)
 
 </td>
 <td width="50%" valign="top">
@@ -69,7 +78,8 @@ Women-safety alert app, built as a team for my MCA minor project and the IIC hac
 ### 💊 Hippo
 Medicine-reminder app that helps users stay on schedule with their doses.
 
-`Flutter` `Dart`
+![Flutter](https://img.shields.io/badge/Flutter-000000?style=flat-square&logo=flutter&logoColor=FFD60A)
+![Dart](https://img.shields.io/badge/Dart-000000?style=flat-square&logo=dart&logoColor=FFD60A)
 
 </td>
 </tr>
@@ -79,16 +89,18 @@ Medicine-reminder app that helps users stay on schedule with their doses.
 ### 📊 FinAnalysis
 Personal-finance analysis app with interactive data exploration and charts.
 
-`Python` `Streamlit` `Pandas`
+![Python](https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=FFD60A)
+![Streamlit](https://img.shields.io/badge/Streamlit-000000?style=flat-square&logo=streamlit&logoColor=FFD60A)
+![Pandas](https://img.shields.io/badge/Pandas-000000?style=flat-square&logo=pandas&logoColor=FFD60A)
 
 </td>
 <td width="50%" valign="top">
 
 ### 🧪 Playgrounds
-- [Flutter-Playground](https://github.com/onlywith-Aditya/Flutter-Playground): 6+ mini apps
-- [Machine-Learning](https://github.com/onlywith-Aditya/Machine-Learning): EDA & statistics
-- [DSA-Mastery](https://github.com/onlywith-Aditya/DSA-Mastery): Python, C, C++ solutions
-- [Web-Development](https://github.com/onlywith-Aditya/Web-Development): HTML, CSS, JS builds
+- ⚡ [Flutter-Playground](https://github.com/onlywith-Aditya/Flutter-Playground): 6+ mini apps
+- ⚡ [Machine-Learning](https://github.com/onlywith-Aditya/Machine-Learning): EDA & statistics
+- ⚡ [DSA-Mastery](https://github.com/onlywith-Aditya/DSA-Mastery): Python, C, C++
+- ⚡ [Web-Development](https://github.com/onlywith-Aditya/Web-Development): HTML, CSS, JS
 
 </td>
 </tr>
@@ -98,58 +110,73 @@ Personal-finance analysis app with interactive data exploration and charts.
 
 ## 🛠️ Tech stack
 
-**Languages**
-<p>
-  <img src="https://skillicons.dev/icons?i=python,c,cpp,dart,js,html,css&perline=10" alt="Languages"/>
+<p align="center">
+  <b>LANGUAGES</b><br/><br/>
+  <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=FFD60A" alt="Python"/>
+  <img src="https://img.shields.io/badge/C-000000?style=for-the-badge&logo=c&logoColor=FFD60A" alt="C"/>
+  <img src="https://img.shields.io/badge/C++-000000?style=for-the-badge&logo=cplusplus&logoColor=FFD60A" alt="C++"/>
+  <img src="https://img.shields.io/badge/Dart-000000?style=for-the-badge&logo=dart&logoColor=FFD60A" alt="Dart"/>
+  <img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=FFD60A" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/SQL-000000?style=for-the-badge&logo=mysql&logoColor=FFD60A" alt="SQL"/>
+  <img src="https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=FFD60A" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css3&logoColor=FFD60A" alt="CSS3"/>
 </p>
 
-**App & Backend**
-<p>
-  <img src="https://skillicons.dev/icons?i=flutter,firebase,sqlite,mysql&perline=10" alt="App and backend"/>
+<p align="center">
+  <b>APP & BACKEND</b><br/><br/>
+  <img src="https://img.shields.io/badge/Flutter-FFD60A?style=for-the-badge&logo=flutter&logoColor=000000" alt="Flutter"/>
+  <img src="https://img.shields.io/badge/Firebase-FFD60A?style=for-the-badge&logo=firebase&logoColor=000000" alt="Firebase"/>
+  <img src="https://img.shields.io/badge/SQLite-FFD60A?style=for-the-badge&logo=sqlite&logoColor=000000" alt="SQLite"/>
 </p>
 
-**Machine Learning & Data**
-<p>
-  <img src="https://skillicons.dev/icons?i=tensorflow,sklearn&perline=10" alt="ML"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white" alt="Matplotlib"/>
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
+<p align="center">
+  <b>MACHINE LEARNING & DATA</b><br/><br/>
+  <img src="https://img.shields.io/badge/TensorFlow-000000?style=for-the-badge&logo=tensorflow&logoColor=FFD60A" alt="TensorFlow"/>
+  <img src="https://img.shields.io/badge/Keras-000000?style=for-the-badge&logo=keras&logoColor=FFD60A" alt="Keras"/>
+  <img src="https://img.shields.io/badge/scikit--learn-000000?style=for-the-badge&logo=scikitlearn&logoColor=FFD60A" alt="scikit-learn"/>
+  <img src="https://img.shields.io/badge/Pandas-000000?style=for-the-badge&logo=pandas&logoColor=FFD60A" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/NumPy-000000?style=for-the-badge&logo=numpy&logoColor=FFD60A" alt="NumPy"/>
+  <img src="https://img.shields.io/badge/Matplotlib-000000?style=for-the-badge&logo=python&logoColor=FFD60A" alt="Matplotlib"/>
+  <img src="https://img.shields.io/badge/Streamlit-000000?style=for-the-badge&logo=streamlit&logoColor=FFD60A" alt="Streamlit"/>
 </p>
 
-**Tools**
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,idea&perline=10" alt="Tools"/>
+<p align="center">
+  <b>TOOLS</b><br/><br/>
+  <img src="https://img.shields.io/badge/Git-FFD60A?style=for-the-badge&logo=git&logoColor=000000" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-FFD60A?style=for-the-badge&logo=github&logoColor=000000" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/VS_Code-FFD60A?style=for-the-badge&logo=visualstudiocode&logoColor=000000" alt="VS Code"/>
+  <img src="https://img.shields.io/badge/Android_Studio-FFD60A?style=for-the-badge&logo=androidstudio&logoColor=000000" alt="Android Studio"/>
+  <img src="https://img.shields.io/badge/IntelliJ_IDEA-FFD60A?style=for-the-badge&logo=intellijidea&logoColor=000000" alt="IntelliJ IDEA"/>
 </p>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
 
 ## 🏆 Achievements
 
-| | |
-|---|---|
-| 🥇 | **1st place** — Prompt Engineering Competition, MBM College (2025) |
-| 🏅 | **Finalist** — IIC 2.0 Hackathon |
-| 🏅 | **Finalist** — IIC 3.0 Hackathon |
-| 📄 | **Research presentation** — *Emotion Prediction Model: Using GRU Forecasting* (conference) |
-| 🧩 | **150+ DSA problems** — 100 on LeetCode, 50 on GeeksforGeeks |
-| 🤝 | **Core team** — Centaurus Arena Club |
+| | Achievement |
+|:-:|---|
+| 🥇 | **1st place**, Prompt Engineering Competition, MBM College (2025) |
+| 🏅 | **Finalist**, IIC 2.0 Hackathon |
+| 🏅 | **Finalist**, IIC 3.0 Hackathon |
+| 📄 | **Conference presentation**, *Emotion Prediction Model: Using GRU Forecasting* |
+| 🧩 | **150+ DSA problems** solved (100 LeetCode · 50 GeeksforGeeks) |
+| 🤝 | **Core team**, Centaurus Arena Club |
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
 
 ## 📈 GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=onlywith-Aditya&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=onlywith-Aditya&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=onlywith-Aditya&show_icons=true&include_all_commits=true&count_private=true&bg_color=000000&title_color=FFD60A&text_color=FFFFFF&icon_color=FFD60A&border_color=FFD60A&border_radius=10" alt="GitHub stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=onlywith-Aditya&layout=compact&langs_count=8&bg_color=000000&title_color=FFD60A&text_color=FFFFFF&border_color=FFD60A&border_radius=10" alt="Top languages"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=onlywith-Aditya&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+  <img src="https://streak-stats.demolab.com/?user=onlywith-Aditya&background=000000&border=FFD60A&stroke=FFD60A&ring=FFD60A&fire=FFD60A&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFD60A&sideLabels=FFD60A&dates=BBBBBB&border_radius=10" alt="GitHub streak"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=onlywith-Aditya&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" width="95%"/>
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=onlywith-Aditya&bg_color=000000&color=FFFFFF&line=FFD60A&point=FFFFFF&area=true&area_color=FFD60A&title_color=FFD60A&hide_border=false&border_color=FFD60A&radius=10" alt="Contribution graph"/>
 </p>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
@@ -168,21 +195,23 @@ Personal-finance analysis app with interactive data exploration and charts.
 
 ## 🎯 Currently
 
-- 🔨 Deepening **full-stack development** skills
-- 🧠 Going deeper into **applied ML** and model evaluation
-- 🧩 Solving DSA problems daily
-- 🌱 Working towards my **first open-source contribution**
+```diff
++ Deepening full-stack development skills
++ Going deeper into applied ML and model evaluation
++ Solving DSA problems daily
++ Working towards my first open-source contribution
+```
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=22D3EE&center=true&vCenter=true&width=520&lines=Thanks+for+visiting!;Let%27s+build+something+together+%F0%9F%A4%9D" alt="Thanks for visiting"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&pause=1200&color=FFD60A&center=true&vCenter=true&width=520&lines=Thanks+for+visiting!;Let%27s+build+something+together+%E2%9A%A1" alt="Thanks for visiting"/>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/adityadadhich">Connect on LinkedIn</a> · open to internships, collaborations and research discussions
+  <a href="https://www.linkedin.com/in/adityadadhich"><img src="https://img.shields.io/badge/Let's_Connect-FFD60A?style=for-the-badge&logo=linkedin&logoColor=000000" alt="Connect on LinkedIn"/></a>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" alt="footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFD60A,50:1a1a1a,100:000000&height=120&section=footer" alt="footer"/>
 </p>
