@@ -167,16 +167,12 @@ Personal-finance analysis app with interactive data exploration and charts.
 ## 📈 GitHub stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=onlywith-Aditya&show_icons=true&include_all_commits=true&count_private=true&bg_color=000000&title_color=FFD60A&text_color=FFFFFF&icon_color=FFD60A&border_color=FFD60A&border_radius=10" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=onlywith-Aditya&layout=compact&langs_count=8&bg_color=000000&title_color=FFD60A&text_color=FFFFFF&border_color=FFD60A&border_radius=10" alt="Top languages"/>
+  <img height="170" src="profile/stats.svg" alt="GitHub stats"/>
+  <img height="170" src="profile/top-langs.svg" alt="Top languages"/>
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=onlywith-Aditya&background=000000&border=FFD60A&stroke=FFD60A&ring=FFD60A&fire=FFD60A&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFD60A&sideLabels=FFD60A&dates=BBBBBB&border_radius=10" alt="GitHub streak"/>
-</p>
-
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=onlywith-Aditya&bg_color=000000&color=FFFFFF&line=FFD60A&point=FFFFFF&area=true&area_color=FFD60A&title_color=FFD60A&hide_border=false&border_color=FFD60A&radius=10" alt="Contribution graph"/>
 </p>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
